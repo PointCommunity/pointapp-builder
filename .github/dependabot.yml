@@ -3,18 +3,23 @@ updates:
   - package-ecosystem: npm
     directory: /
     schedule:
-      interval: weekly
-    ignore:
-      # Keep the documented TypeScript 5.9 toolchain until the TypeScript 6 migration is tested.
-      - dependency-name: typescript
-        versions: ['>=6.0.0']
+      interval: monthly
+      day: monday
+      time: '06:37'
+      timezone: America/Chicago
+    open-pull-requests-limit: 1
     groups:
       npm-dependencies:
         patterns: ['*']
+
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
+      day: monday
+      time: '06:47'
+      timezone: America/Chicago
+    open-pull-requests-limit: 1
     groups:
       workflow-dependencies:
         patterns: ['*']
